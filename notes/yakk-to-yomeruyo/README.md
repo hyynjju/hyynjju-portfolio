@@ -1,8 +1,8 @@
 ---
-title: 직접 만든 서비스에 1,300명의 사용자가 생기기까지 — Yakk에서 Yomeruyo로
+title: 직접 만든 서비스에 1,500명의 사용자가 생기기까지 — Yakk에서 Yomeruyo로
 date: 2026-10-26
 project: yakk-to-yomeruyo
-summary: Yakk의 시행착오를 바탕으로 Yomeruyo를 기획·출시하고, 7개월간 1,300명에게 도달하기까지의 기록
+summary: Yakk의 시행착오를 바탕으로 Yomeruyo를 기획·출시하고, 9개월간 1,500명에게 도달하기까지의 기록
 tags:
   - Personal Project
 cover: /notes/yakk-to-yomeruyo/images/cover.jpg

@@ -41,7 +41,7 @@ if (project && main) {
       <h1 class="detail-heading">${escapeHTML(project.headline || project.name)}</h1>
       <p class="detail-lead">${escapeHTML(project.description)}</p>
       ${project.url ? `<a class="detail-visit" href="${escapeHTML(project.url)}" target="_blank" rel="noopener noreferrer">View Project</a>` : ''}
-      <div class="detail-hero-image-frame image-loading"><img class="detail-hero-image" src="${escapeHTML(project.assets?.cover || '')}" alt="${escapeHTML(project.name)} project cover" onload="this.parentElement.classList.remove('image-loading')" onerror="window.imageFormatFallback(this)"></div>
+      <div class="detail-hero-image-frame image-loading"><img class="detail-hero-image" src="${escapeHTML(project.assets?.cover || '')}" alt="${escapeHTML(project.name)} project cover" onload="this.parentElement.style.aspectRatio=this.naturalWidth/this.naturalHeight;this.parentElement.classList.remove('image-loading')" onerror="window.imageFormatFallback(this)"></div>
     </section>
 
     <section class="detail-overview content-width" id="about">
@@ -53,7 +53,7 @@ if (project && main) {
         ${project.status ? `<div class="detail-fact"><h2>Status</h2><div class="detail-chips"><span class="detail-chip ${project.status === 'Released' ? 'status-released' : 'status-concept'}">${escapeHTML(project.status)}</span></div></div>` : ''}
         <div class="detail-fact"><h2>Role</h2><div class="detail-chips">${roleItems.map(chip).join('')}</div></div>
         <div class="detail-fact"><h2>Work</h2><div class="detail-chips">${workItems.map(chip).join('')}</div></div>
-        <div class="detail-fact"><h2>Tools</h2><div class="detail-chips">${toolItems.map(chip).join('')}</div></div>
+        ${toolItems.length ? `<div class="detail-fact"><h2>Tools</h2><div class="detail-chips">${toolItems.map(chip).join('')}</div></div>` : ''}
         ${project.award ? `<div class="detail-fact"><h2>Award</h2><div class="detail-award-list">${(Array.isArray(project.award) ? project.award : [{ title: project.award }]).map((award) => `<p class="detail-period">${award.date ? `<span class="detail-award-date">${escapeHTML(award.date)}</span><br>` : ''}${escapeHTML(award.title)}</p>`).join('')}</div></div>` : ''}
         ${(project.duration || project.period) ? `<div class="detail-fact"><h2>Duration</h2><p class="detail-period">${escapeHTML(project.duration || project.period)}</p></div>` : ''}
       </div>

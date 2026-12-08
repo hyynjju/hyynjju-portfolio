@@ -9,7 +9,7 @@ For each project folder under `assets/projects/`, use these filenames:
 - `icon/icon.png` or `icon/icon.jpg` — app or project icon shown at the top of its detail page
 - `gallery/01.png` or `gallery/01.jpg`, then `02`, `03`, and onward — all numbered images are shown in order
 
-Project folders: `yomeruyo`, `pay-id`, `ontime`, `poom`, `mekki`, `yakk`, `qgenie`, `intone`.
+Project folders: `social-media-design`, `yomeruyo`, `pay-id`, `ontime`, `poom`, `mekki`, `yakk`, `qgenie`, `intone`.
 
 Shared site images:
 
